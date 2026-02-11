@@ -1,0 +1,13 @@
+body {
+    background-color: pink;
+    text-align: center;
+}
+#mainContent, h2 {
+    text-align: center;
+    margin-top: 10%;
+    font-size: 200%;
+}
+h2 {
+    /* background-color: aliceblue; */
+    padding: 20px;
+}

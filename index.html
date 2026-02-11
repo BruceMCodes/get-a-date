@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Get A Date</title>
+</head>
+<body>
+    <h2>&#10084; Get A Date &#10084;</h2>
+    <div id="mainContent">
+        
+        Here's A Random Date:
+        <span id="randomDate"></span>
+    </div>
+    <footer>
+        <p>You're welcome :)</p>
+    </footer>
+    
+</body>
+<script>
+    const minDate = new Date();
+    const maxDate = new Date('2027-02-11T00:00:00Z');
+
+    // Generate a random date
+    const generatedDate = randomDate(minDate, maxDate);
+
+    // Log the result
+    console.log(generatedDate);
+    
+    console.log(generatedDate.toISOString());
+
+    console.log(new Intl.DateTimeFormat('en-US').format(generatedDate));
+
+    document.getElementById("randomDate").innerHTML = new Intl.DateTimeFormat('en-US').format(generatedDate);
+
+    function randomDate(start, end) {
+    
+        const startTime = start.getTime();
+        const endTime = end.getTime();
+
+    
+        const randomTime = startTime + Math.random() * (endTime - startTime);
+
+    
+        return new Date(randomTime);
+    }
+
+</script>
+
+
+</html>
